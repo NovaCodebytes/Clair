@@ -1,18 +1,19 @@
-# Clair — comptes et synchronisation en ligne
+# Clair ☀️
 
-Cette version utilise Supabase pour l'authentification et pour synchroniser les notes et les tâches entre appareils. GitHub Pages héberge les fichiers de l'app ; Supabase conserve les comptes et les données.
+**Clair** est un espace personnel pour poser ses idées, suivre ses tâches et organiser sa semaine. L’application est pensée pour rester simple et retrouver facilement ce qu’on a à faire.
 
-## Mise en route
+Clair s’inspire de l’approche d’organisation personnelle présentée dans l’article [My Obsidian Setup](https://jcnf.me/posts/my_obsidian_setup.html).
 
-1. Crée un projet sur [Supabase](https://supabase.com/).
-2. Dans **SQL Editor**, exécute le contenu de `supabase.sql`.
-3. Dans les réglages API du projet, copie l'URL du projet et sa clé **publishable** (ou la clé `anon` historique).
-4. Remplace les valeurs de `config.js` par ces deux valeurs.
-5. Publie `index.html` et `config.js` sur GitHub Pages. Garde `supabase.sql` et ce README dans le dépôt si tu veux.
-6. Dans Supabase **Authentication → URL Configuration**, ajoute l'adresse GitHub Pages dans les URL autorisées. Exemple : `https://TON-NOM.github.io/TON-DEPOT/`.
+## Comment utiliser Clair
 
-Les personnes peuvent ensuite créer leur propre compte depuis l'écran d'inscription. Chaque compte ne peut lire et modifier que son propre espace grâce aux règles RLS de la table.
+- **Accueil** : retrouve un aperçu de ta journée et accède rapidement à tes notes et tâches.
+- **Notes** : crée une note pour garder une idée, un rappel ou une information utile.
+- **Tâches** : ajoute ce que tu as à faire, puis marque les tâches terminées.
+- **Semaine** : choisis un jour pour consulter et organiser les éléments prévus pour cette journée.
+- **Mon compte** : modifie ton pseudo, ton adresse e-mail ou ton mot de passe. Tu peux aussi demander la suppression de ton compte.
 
-La clé publishable/anon peut être présente dans une app web. **Ne mets jamais la clé `service_role` dans `config.js` ou dans le dépôt.**
+Crée un compte ou connecte-toi pour retrouver ton espace. Les notes et les tâches sont associées à ton compte et synchronisées en ligne, ce qui te permet d’y accéder depuis tes appareils.
 
-Par défaut, Supabase peut demander de confirmer l'adresse e-mail. Dans ce cas, l'utilisateur confirme le lien reçu avant de se connecter.
+## Présentation à copier-coller
+
+> Clair est une application d’organisation personnelle pour noter ses idées, gérer ses tâches et préparer sa semaine. Connecte-toi pour retrouver tes notes et tes tâches depuis tes différents appareils. Clair s’inspire de [My Obsidian Setup](https://jcnf.me/posts/my_obsidian_setup.html).
