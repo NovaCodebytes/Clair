@@ -12,7 +12,7 @@ Clair s’inspire de l’approche d’organisation personnelle présentée dans 
 - **Semaine** : choisis un jour pour consulter et organiser les éléments prévus pour cette journée.
 - **Mon compte** : modifie ton pseudo, ton adresse e-mail ou ton mot de passe. Tu peux aussi demander la suppression de ton compte.
 
-Crée un compte ou connecte-toi pour retrouver ton espace. Les notes et les tâches sont associées à ton compte et synchronisées en ligne, ce qui te permet d’y accéder depuis tes appareils.
+Crée un compte avec un nom d’utilisateur unique, puis connecte-toi avec ce nom ou avec ton adresse e-mail. Les notes et les tâches sont associées à ton compte et synchronisées en ligne, ce qui te permet d’y accéder depuis tes appareils.
 
 ## Présentation à copier-coller
 
